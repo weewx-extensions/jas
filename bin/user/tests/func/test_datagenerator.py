@@ -24,6 +24,8 @@ import user.jas
 
 from user.tests.func.data.datagenerator_results import result1, result2
 
+VERSION = user.jas.VERSION
+
 binding = 'wx_binding'
 config = configobj.ConfigObj('bin/user/tests/func/data/weewx.test.conf', file_error=True)
 # WeeWX moved the location of schemas in 5.2
@@ -59,11 +61,11 @@ class TestDataGenerator(unittest.TestCase):
 
             result = generator._gen_it(time_span, 'foo', 'day', 'day', None)
             # print(result)
-            self.assertEqual(result, result1.format(now=now))
+            self.assertEqual(result, result1.format(VERSION=VERSION, now=now))
 
             result = generator._gen_data_load(time_span, 'foo', 'day', 'active', 'day', 'day_')
             # print(result)
-            self.assertEqual(result, result2.format(now=now, utc_offset=utc_offset))
+            self.assertEqual(result, result2.format(VERSION=VERSION, now=now, utc_offset=utc_offset))
 
             print("done 1")
 

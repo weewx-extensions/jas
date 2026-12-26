@@ -10,8 +10,6 @@
 # pylint: disable=line-too-long
 # pylint: disable=too-many-lines
 
-VERSION = "1.3.0-rc01a"
-
 result1 =\
 '''
 /* jas {VERSION} {now} */

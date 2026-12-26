@@ -23,6 +23,8 @@ import user.jas
 
 from user.tests.func.data.chartgenerator_results import result1, result2, result3, result4
 
+VERSION = user.jas.VERSION
+
 config = configobj.ConfigObj('bin/user/tests/func/data/weewx.test.conf', file_error=True)
 
 # WeeWX moved the location of schemas in 5.2
@@ -58,7 +60,7 @@ class TestChartGenerator(unittest.TestCase):
 
             result = generator._gen_charts(helpers.random_string(), 'day', 'day', 'day')
             # print(result)
-            self.assertEqual(result, result1.format(now=now, utc_offset=utc_offset))
+            self.assertEqual(result, result1.format(VERSION=VERSION, now=now, utc_offset=utc_offset))
 
             print("done 1")
 
@@ -84,7 +86,7 @@ class TestChartGenerator(unittest.TestCase):
 
             result = generator._gen_charts(helpers.random_string(), 'yeartoyear', 'yeartoyear', 'yeartoyear')
             # print(result)
-            self.assertEqual(result, result2.format(now=now, utc_offset=utc_offset))
+            self.assertEqual(result, result2.format(VERSION=VERSION, now=now, utc_offset=utc_offset))
 
             print("done 1")
 
@@ -110,7 +112,7 @@ class TestChartGenerator(unittest.TestCase):
 
             result = generator._gen_charts(helpers.random_string(), 'multiyear', 'year', 'multiyear')
             # print(result)
-            self.assertEqual(result, result3.format(now=now, utc_offset=utc_offset))
+            self.assertEqual(result, result3.format(VERSION=VERSION, now=now, utc_offset=utc_offset))
 
             print("done 1")
 
@@ -136,7 +138,7 @@ class TestChartGenerator(unittest.TestCase):
 
             result = generator._gen_charts(helpers.random_string(), 'debug', 'last24hours', 'debug')
             # print(result)
-            self.assertEqual(result, result4.format(now=now, utc_offset=utc_offset))
+            self.assertEqual(result, result4.format(VERSION=VERSION, now=now, utc_offset=utc_offset))
 
             print("done 1")
 

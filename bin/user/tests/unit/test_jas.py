@@ -22,6 +22,7 @@ from user.tests.unit.data.test_results import result1, result2
 
 from weewx import __version__ as weewx_version
 
+VERSION = user.jas.VERSION
 
 class TestExtensions(unittest.TestCase):
     report_name = helpers.random_string()
@@ -249,7 +250,7 @@ class TestExtensions(unittest.TestCase):
                 extension_list = SUT.get_extension_list(None, None)[0]
 
                 jas_options = extension_list['genJasOptions'](helpers.random_string(), TestExtensions.page_name)
-                self.assertEqual(jas_options, result2.format(now=now))
+                self.assertEqual(jas_options, result2.format(VERSION=VERSION, now=now))
 
     def test_extension_getRange(self):
         self.maxDiff = None
