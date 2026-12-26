@@ -40,7 +40,7 @@ console.debug(Date.now().toString() + ' ending');
 '''
 
 result2 = \
-'''/* jas 1.2.0-rc03 {now} */
+'''/* jas 1.3.0-rc01a {now} */
 jasOptions = {{}};
 jasOptions.pageMQTT = true;
 jasOptions.displayAerisObservation = -false;
