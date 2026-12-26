@@ -10,9 +10,11 @@
 # pylint: disable=line-too-long
 # pylint: disable=too-many-lines
 
+VERSION = "1.3.0-rc01a"
+
 result1 =\
 '''
-/* jas 1.2.0-rc03 {now} */
+/* jas {VERSION} {now} */
 utc_offset = {utc_offset};
 function simpleTooltipFormatter(args) {{
   dateTime = moment.unix(args[0].axisValue/1000).utcOffset(utc_offset).format(dateTimeFormat[lang].chart[aggregate_interval].toolTipX);
@@ -907,7 +909,7 @@ function updateChartData() {{
 
 result2 =\
 '''
-/* jas 1.2.0-rc03 {now} */
+/* jas {VERSION} {now} */
 utc_offset = {utc_offset};
 function simpleTooltipFormatter(args) {{
   dateTime = moment.unix(args[0].axisValue/1000).utcOffset(utc_offset).format(dateTimeFormat[lang].chart[aggregate_interval].toolTipX);
@@ -2019,7 +2021,7 @@ function updateChartData() {{
 
 result3 =\
 '''
-/* jas 1.2.0-rc03 {now} */
+/* jas {VERSION} {now} */
 utc_offset = {utc_offset};
 function simpleTooltipFormatter(args) {{
   dateTime = moment.unix(args[0].axisValue/1000).utcOffset(utc_offset).format(dateTimeFormat[lang].chart[aggregate_interval].toolTipX);
@@ -2842,7 +2844,7 @@ function updateChartData() {{
 
 result4 =\
 '''
-/* jas 1.2.0-rc03 {now} */
+/* jas {VERSION} {now} */
 utc_offset = {utc_offset};
 function simpleTooltipFormatter(args) {{
   dateTime = moment.unix(args[0].axisValue/1000).utcOffset(utc_offset).format(dateTimeFormat[lang].chart[aggregate_interval].toolTipX);

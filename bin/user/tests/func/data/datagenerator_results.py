@@ -9,11 +9,12 @@
 
 # pylint: disable=line-too-long
 
+
 result1 =\
 '''<!doctype html>
 <html>
   <head>
-    <meta name="generator" content="jas 1.2.0-rc03 {now}">
+    <meta name="generator" content="jas {VERSION} {now}">
     <script src="https://cdn.jsdelivr.net/npm/moment@2.29.1/moment.min.js"></script>
     <script src="None?ts=1770409500"></script>
     <script>
@@ -33,7 +34,7 @@ result1 =\
 
 result2 =\
 '''// the start
-/* jas 1.2.0-rc03 {now} */
+/* jas {VERSION} {now} */
 pageData = {{}};
 function day_dataLoad() {{
   traceStart = Date.now();

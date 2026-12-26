@@ -10,6 +10,9 @@
 # pylint: disable=line-too-long
 # pylint: disable=too-many-lines
 
+VERSION = "1.3.0-rc01a"
+
+
 result1 =\
 '''// start
 selectedYear = '{year}';
@@ -40,7 +43,7 @@ console.debug(Date.now().toString() + ' ending');
 '''
 
 result2 = \
-'''/* jas 1.3.0-rc01a {now} */
+'''/* jas {VERSION} {now} */
 jasOptions = {{}};
 jasOptions.pageMQTT = true;
 jasOptions.displayAerisObservation = -false;
